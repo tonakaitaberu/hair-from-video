@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+
+# 案件の成果物は上げない
+*.glb
+*.mp4
+work/
+keep/
+log/
+viewer/data/
