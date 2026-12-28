@@ -1,12 +1,14 @@
 # hair-from-video
 
-人物が1周する360度動画から、髪だけの3Dモデル（GLB）を作るClaude Code用のスキル。
+人物が1周する360度動画から、ドール風の髪の3Dモデル（GLB）を生成するClaude Code用のスキル。
+
+ドールのウィッグのように、まとまった毛束の上に細い毛筋とほつれを重ね、ふんわりした髪に仕上げる。作るのは髪だけで、顔や体は作らない。
 
 [English](README.en.md)
 
-![動画から作った髪。前、後ろ、毛先](docs/hair.jpg)
+![動画から作ったドール風の髪。前、後ろ、毛先](docs/hair.jpg)
 
-- 毛束、3段のヘアカード、細い毛、浮き毛を重ねたGLB
+- ドール風の髪のGLB。毛束、3段のヘアカード、細い毛、浮き毛を重ねている
 - 動画と並べて見られる比較ビューワ（日本語・英語）。スライダーで毛を調整し、GLBで保存できる
 - 作った手順を、途中の画像と実測値つきでまとめたHTML資料
 
@@ -30,7 +32,7 @@ pip install -r "$HOME\.claude\skills\hair-from-video\requirements.txt"
 
 Claude Codeに、動画の場所を添えて頼む。
 
-> この360度動画から髪を作って　D:\video\turntable.mp4
+> この360度動画からドール風の髪を作って　D:\video\turntable.mp4
 
 Claudeが動画の測定、毛束の線の読み取り、組み立て、検査まで進める。コマンドと判断の基準は [SKILL.md](SKILL.md) にある。
 

@@ -1,12 +1,14 @@
 # hair-from-video
 
-A Claude Code skill that builds a hair-only 3D model (GLB) from a 360-degree video of a character.
+A Claude Code skill that generates doll-style 3D hair (GLB) from a 360-degree video of a character.
+
+Like a doll wig, the hair has well-defined locks, with fine strands and loose ends layered on top for a soft, fluffy look. It builds the hair only, not the face or body.
 
 [日本語](README.md)
 
-![Hair built from a video: front, back and tips](docs/hair.jpg)
+![Doll-style hair built from a video: front, back and tips](docs/hair.jpg)
 
-- A GLB made of locks, three tiers of hair cards, fine hairs and flyaways
+- Doll-style hair as a GLB, made of locks, three tiers of hair cards, fine hairs and flyaways
 - A viewer (Japanese and English) that shows the hair next to the video. Adjust the hairs with sliders and save the result as GLB
 - An HTML report of how the hair was built, with intermediate images and measured values
 
@@ -32,7 +34,7 @@ pip install -r "$HOME\.claude\skills\hair-from-video\requirements.txt"
 
 Ask Claude Code and give it the path of the video.
 
-> Build the hair from this 360-degree video: D:\video\turntable.mp4
+> Build doll-style hair from this 360-degree video: D:\video\turntable.mp4
 
 Claude measures the video, reads the lock edges, builds the hair and checks it. The commands are in [SKILL.md](SKILL.md) (Japanese).
 
